@@ -4,6 +4,17 @@ IncidentIQ is a portfolio prototype for infrastructure incident triage. It retri
 
 > Demo only: all records are synthetic. It is not connected to monitoring, ticketing, or production systems.
 
+## Review the prototype
+
+```mermaid
+flowchart LR
+    N0["Incident description"] --> N1["Similar incidents and runbooks"] --> N2["Suggested checks"] --> N3["Human review"]
+```
+
+Choose a synthetic incident and remove one important symptom from its description. Compare the two sets of suggested checks. Which severity hints still have evidence? Which ones would you hold for a human reviewer?
+
+[Run locally](#quick-start) · [Check the tests](#tests)
+
 ## Features
 - Semantic retrieval for incident descriptions and runbook passages.
 - TF-IDF fallback if semantic dependencies, model initialization, or a semantic query are unavailable.
