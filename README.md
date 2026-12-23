@@ -27,7 +27,7 @@ Choose a synthetic incident and remove one important symptom from its descriptio
 Python 3.10+:
 
 ```bash
-git clone https://github.com/OnlineAnuragMishra/IncidentIQ.git
+git clone https://github.com/WolfeusMishra/IncidentIQ.git
 cd IncidentIQ
 python -m venv .venv
 # Windows: .venv\\Scripts\\activate
