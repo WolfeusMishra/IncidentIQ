@@ -1,5 +1,7 @@
 # IncidentIQ — AI Incident Triage Assistant
 
+**Free to use · Proprietary software.** You may use the app and its authorized releases at no charge. All rights to the original code and project materials are reserved. See the [license](LICENSE).
+
 IncidentIQ is a portfolio prototype for infrastructure incident triage. It retrieves similar synthetic incidents and relevant runbook passages using semantic embeddings (Sentence Transformers + ChromaDB), with TF-IDF lexical fallback. It returns evidence-linked category and severity hints, diagnostic checks, and an explicit human-review requirement.
 
 > Demo only: all records are synthetic. It is not connected to monitoring, ticketing, or production systems.
